@@ -1,0 +1,18 @@
+Original studio code is MIT. Bundled Python and its libraries retain their
+licenses in runtime/LICENSE.txt and runtime/Lib/site-packages/*.dist-info.
+See NOTICE-Go and NOTICE-OpenSSL. Microsoft runtime files shipped in the
+official Windows Python distribution retain Microsoft redistributable terms.
+
+BSD family: cloudpickle, joblib, llvmlite, numba, numpy, pandas,
+python-dateutil, scikit-learn, scipy, threadpoolctl, colorama.
+MIT: et_xmlfile, openpyxl, pytz, shap, slicer.
+Apache 2.0 or BSD: packaging. Apache 2.0: tzdata. PSF: typing_extensions.
+tqdm is supplied unmodified under MIT/MPL 2.0. Corresponding source:
+https://pypi.org/project/tqdm/4.70.1/#files
+Numerical wheels include their own notices for native dependencies.
+
+Iris: Fisher, R. A. (1936). Iris. UCI Machine Learning Repository.
+https://doi.org/10.24432/C56C76 · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Scikit-learn version reformatted to CSV, with integer labels.
+Friedman data generated with scikit-learn make_friedman1, seed 42.
